@@ -21,6 +21,8 @@ df <- function(x){
 	return(df_x)
 }
 
-result <- newton(f, df, 4)
+x_0 <- 4
+
+result <- newton(f, df, x_0)
 result
 plot(result)

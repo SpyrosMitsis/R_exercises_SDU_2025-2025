@@ -21,10 +21,11 @@ dy_dt <- function(y, t) {
 
 y0 <- 1
 t0 <- 0
-num_of_steps <- 30
-step_size <- 0.2
+num_of_steps <- 100
+step_size <- 0.01
 
 result <- euler(dy_dt, y0, t0, num_of_steps, step_size)
 
+tail(result$y)
 plot(result$time, result$y)
 
